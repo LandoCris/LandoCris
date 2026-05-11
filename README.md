@@ -48,6 +48,7 @@ things break is how I learn to build them better.
 - **EVE-NG** — Network virtualization and simulation
 - **py-shell** — Python-based CLI framework for custom offensive security tooling
 - **cshell** — Self-crafted C exploitation framework and custom payloads *(Ethical Use Only)*
+- **websploit** - Self-crafter cmd2 python based cli-framework for detecting and enumerating web-applications
 
 ---
 
